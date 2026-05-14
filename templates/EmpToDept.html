@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <table border="2px">
+            <tr>
+                <th>Empno</th>
+                <th>Ename</th>
+                <th>Job</th>
+                <th>Mgr</th>
+                <th>Sal</th>
+                <th>Hiredate</th>
+                <th>Comm</th>
+                <th>Deptno</th>
+                <th>Dname</th>
+                <th>Deptno</th>
+                <th>Loc</th>
+            </tr>
+            {% for EDO in QSLEDO %}
+                <tr>
+                    <td>{{EDO.empno}}</td>
+                    <td>{{EDO.ename}}</td>
+                    <td>{{EDO.job}}</td>
+                    <td>{{EDO.mgr}}</td>
+                    <td>{{EDO.sal}}</td>
+                    <td>{{EDO.hiredate}}</td>
+                    <td>{{EDO.comm}}</td>
+                    <td>{{EDO.deptno}}</td>
+                    <td>{{EDO.deptno.dname}}</td>
+                    <td>{{EDO.deptno.deptno}}</td>
+                    <td>{{EDO.deptno.loc}}</td>
+                </tr>
+            {% endfor %}
+        </table>
+    </center>
+</body>
+</html>
